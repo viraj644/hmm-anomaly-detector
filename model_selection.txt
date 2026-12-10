@@ -1,0 +1,11 @@
+states  train_loglik        BIC   val_loglik_per_sample
+     2      -13805.1    27668.3     -3.5602
+     3       -9701.3    19518.8     -2.4962
+     4       -9697.4    19585.5     -2.4967
+     5       -9692.7    19667.5     -2.4970
+     6       -9686.3    19762.5     -2.4954
+
+selected hidden states: 3
+criterion: lowest BIC on the first 80% of the normal data, cross-checked with log-likelihood per sample on the held-out 20%.
+each candidate was fitted with 5 random restarts and the best log-likelihood was kept.
+the selected model was then refitted on the full normal data.
